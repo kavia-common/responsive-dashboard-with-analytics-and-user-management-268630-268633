@@ -1,0 +1,4 @@
+{
+    "command": "chmod +x startup.sh && sudo ./startup.sh &",
+    "working_directory": "/home/kavia/workspace/code-generation/responsive-dashboard-with-analytics-and-user-management-268630-268633/fitness_database"
+}

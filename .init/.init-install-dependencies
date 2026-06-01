@@ -1,0 +1,4 @@
+{
+    "command": "cd db_visualizer && npm install",
+    "working_directory": "/home/kavia/workspace/code-generation/responsive-dashboard-with-analytics-and-user-management-268630-268633/fitness_database"
+}
